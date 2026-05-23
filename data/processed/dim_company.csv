@@ -1,0 +1,9 @@
+ticker,company_name,display_name,sector,industry,exchange
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ

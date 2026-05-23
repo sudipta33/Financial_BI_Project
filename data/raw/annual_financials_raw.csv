@@ -1,0 +1,49 @@
+ticker,company_name,display_name,sector,industry,exchange,fiscal_year,fiscal_year_end,source,stock_price,market_cap,revenue,gross_profit,net_income,operating_income,ebitda,rd_expense,eps,free_cash_flow,total_assets,total_liabilities
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2019,2019-12-31,yfinance,73.4124984741211,1078.2354999388733,,,,,,,,,,
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2020,2020-12-31,yfinance,132.69000244140625,1948.8653034978026,,,,,,,,,,
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2021,2021-12-31,yfinance,177.57000732421875,2608.033912493408,,,,,,,,,,
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2022,2022-12-31,yfinance,129.92999267578125,1908.328057506592,394.328,170.782,99.803,119.437,130.541,26.251,6.11,111.443,352.755,302.083
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2023,2023-12-31,yfinance,192.52999877929688,2827.7566327510986,383.285,169.148,96.995,114.301,125.82,29.915,6.13,99.584,352.583,290.437
+AAPL,Apple Inc.,Apple,Information Technology,Consumer Electronics,NASDAQ,2024,2024-12-31,yfinance,250.4199981689453,3678.0076626266477,391.035,180.683,93.736,123.216,134.661,31.37,6.08,108.807,364.98,308.03
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2019,2019-12-31,yfinance,157.6999969482422,1171.4641301510164,,,,,,,,,,
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2020,2020-12-31,yfinance,222.4199981689453,1652.2324332618098,,,,,,,,,,
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2021,2021-12-31,yfinance,336.32000732421875,2498.331214056761,,,,,,,,,,
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2022,2022-12-31,yfinance,239.82000732421875,1781.4872651207606,198.27,135.62,72.738,83.383,100.239,24.512,9.65,65.149,364.84,198.298
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2023,2023-12-31,yfinance,376.0400085449219,2793.3886495675542,211.915,146.052,72.361,88.523,105.14,27.195,9.68,59.475,411.976,205.753
+MSFT,Microsoft Corporation,Microsoft,Information Technology,Software - Infrastructure,NASDAQ,2024,2024-12-31,yfinance,421.5,3131.085227736,245.122,171.008,88.136,109.433,133.009,29.51,11.8,74.071,512.163,243.686
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2019,2019-12-31,yfinance,5.882500171661377,142.4772437937912,,,,,,,,,,
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2020,2020-12-31,yfinance,13.055000305175781,316.1989642038927,,,,,,,,,,
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2021,2021-12-31,yfinance,29.410999298095703,712.3498503919842,,,,,,,,,,
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2022,2022-12-31,yfinance,14.61400032043457,353.9587633992436,,,,,,,,,,
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2023,2023-12-31,yfinance,49.52199935913086,1199.4488346702626,26.974,15.356,4.368,5.577,5.986,7.339,0.174,3.808,41.182,19.081
+NVDA,NVIDIA Corporation,NVIDIA,Information Technology,Semiconductors,NASDAQ,2024,2024-12-31,yfinance,134.2899932861328,3252.5741698518605,60.922,44.301,29.76,32.972,35.583,8.675,1.19,27.021,65.728,22.75
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2019,2019-12-31,yfinance,92.39199829101562,993.8708366271801,,,,,,,,,,
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2020,2020-12-31,yfinance,162.84649658203125,1751.75758500211,,,,,,,,,,
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2021,2021-12-31,yfinance,166.7169952392578,1793.3929626297875,,,,,,,,,,
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2022,2022-12-31,yfinance,84.0,903.597192624,513.983,225.152,-2.722,12.248,38.352,,-0.27,-16.893,462.675,316.632
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2023,2023-12-31,yfinance,151.94000244140625,1634.4352339683142,574.785,270.046,30.425,36.852,89.402,,2.9,32.217,527.854,325.979
+AMZN,"Amazon.com, Inc.",Amazon,Consumer Discretionary,Internet Retail,NASDAQ,2024,2024-12-31,yfinance,219.38999938964844,2360.0022325984214,637.959,311.671,59.248,68.593,123.815,,5.53,32.878,624.894,338.924
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2019,2019-12-31,yfinance,66.96949768066406,811.3652091715179,,,,,,,,,,
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2020,2020-12-31,yfinance,87.63200378417969,1061.7006479503457,,,,,,,,,,
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2021,2021-12-31,yfinance,144.8520050048828,1754.9463772315862,,,,,,,,,,
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2022,2022-12-31,yfinance,88.2300033569336,1068.9456783781616,282.836,156.633,59.972,74.842,85.16,39.5,4.56,60.01,365.264,109.12
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2023,2023-12-31,yfinance,139.69000244140625,1692.406423450981,307.394,174.062,73.795,84.293,97.971,45.427,5.8,69.495,402.392,119.013
+GOOGL,Alphabet Inc.,Alphabet,Communication Services,Internet Content & Information,NASDAQ,2024,2024-12-31,yfinance,189.3000030517578,2293.4536153256017,350.018,203.712,100.118,112.39,135.394,49.326,8.04,72.764,450.256,125.172
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2019,2019-12-31,yfinance,205.25,521.011383146,,,,,,,,,,
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2020,2020-12-31,yfinance,273.1600036621094,693.3957190166237,,,,,,,,,,
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2021,2021-12-31,yfinance,336.3500061035156,853.7986937937063,,,,,,,,,,
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2022,2022-12-31,yfinance,120.33999633789062,305.4738511073762,116.609,91.36,23.2,28.944,37.69,35.338,8.59,19.289,185.727,60.014
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2023,2023-12-31,yfinance,353.9599914550781,898.5002909932111,134.902,108.943,39.098,46.751,59.052,38.483,14.87,44.068,229.623,76.455
+META,"Meta Platforms, Inc.",Meta Platforms,Communication Services,Internet Content & Information,NASDAQ,2024,2024-12-31,yfinance,585.510009765625,1486.27225351433,164.501,134.34,62.36,69.38,86.876,43.873,23.86,54.072,276.054,93.417
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2019,2019-12-31,yfinance,329.80999755859375,133.30920101318358,,,,,,,,,,
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2020,2020-12-31,yfinance,500.1199951171875,202.1485020263672,,,,,,,,,,
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2021,2021-12-31,yfinance,567.0599975585938,229.2056510131836,,,,,,,,,,
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2022,2022-12-31,yfinance,336.5299987792969,136.0254255065918,17.606,15.441,4.756,6.098,6.976,2.987,10.1,7.396,27.165,13.114
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2023,2023-12-31,yfinance,596.5999755859375,241.14571013183593,19.409,17.055,5.428,6.65,7.784,3.473,11.82,6.942,29.779,13.261
+ADBE,Adobe Inc.,Adobe,Information Technology,Software - Application,NASDAQ,2024,2024-12-31,yfinance,444.67999267578125,179.73965303955077,21.505,19.147,5.56,7.741,7.957,3.944,12.36,7.873,30.23,16.125
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2019,2019-12-31,yfinance,162.63999938964844,133.04826042485962,,,,,,,,,,
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2020,2020-12-31,yfinance,222.52999877929688,182.04149865371923,,,,,,,,,,
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2021,2021-12-31,yfinance,254.1300048828125,207.89200195712306,,,,,,,,,,
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2022,2022-12-31,yfinance,132.58999633789062,108.46574292115771,,,,,,,,,,
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2023,2023-12-31,yfinance,263.1400146484375,215.26267417936913,31.352,22.992,0.208,1.858,5.644,5.055,0.21,6.313,98.849,40.49
+CRM,"Salesforce, Inc.",Salesforce,Information Technology,Software - Application,NYSE,2024,2024-12-31,yfinance,334.3299865722656,273.49989724691164,34.857,26.316,4.136,5.999,9.958,4.906,4.2,9.498,99.823,40.177
